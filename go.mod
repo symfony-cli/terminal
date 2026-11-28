@@ -1,6 +1,6 @@
 module github.com/symfony-cli/terminal
 
-go 1.17
+go 1.25
 
 require (
 	github.com/mattn/go-colorable v0.1.13
